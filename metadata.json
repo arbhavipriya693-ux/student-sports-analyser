@@ -1,0 +1,6 @@
+{
+  "name": "College Sports Talent & Team Management API",
+  "description": "Flask and Supabase API and interactive portal for student sports registration, talent scouting, and college team selection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
